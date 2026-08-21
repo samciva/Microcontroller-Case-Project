@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Home | Microcontroller Case Project</title>
+<meta name="description" content="Microcontroller Case Project — Home Page.">
+<link rel="icon" href="images/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a href="index.html" class="logo-link" aria-label="Microcontroller Case Project — Home">
+      <img src="images/logo.svg" alt="Microcontroller Case Project logo" width="32" height="32">
+      <span class="logo-wordmark">MCU CASE</span>
+    </a>
+
+    <button class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="primary-navigation" aria-label="Toggle navigation menu">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+
+    <nav class="main-nav" id="primary-navigation" data-main-nav aria-label="Primary">
+      <ul role="list">
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="prototype-1.html">Prototype 1</a></li>
+        <li><a href="prototype-2.html">Prototype 2</a></li>
+        <li><a href="final-design.html">Final Design</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button class="theme-toggle" data-theme-toggle aria-label="Switch to dark mode"></button>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="wrap">
+      <h1 class="page-title">Microcontroller Case Project</h1>
+      <p class="page-subtitle">Sam Ciavarella, for Lewis Web Unit</p>
+    </div>
+  </section>
+
+  <section class="content-section">
+    <div class="wrap">
+      <p>
+        <b>WEBSITE PURPOSE</b> <br>
+
+        We're designing a case to protect the pins, logic board and buttons on the ESP32 controller. We must allow access to the pins, buttons & USB Port. We also added ventilation. <br>
+        <br>
+        The controller is smalll and fragile and may break without a case.<br>
+        <br>
+        We’ve shared designs, printing notes, digital resources and feedback amongst our team.
+      </p>
+
+      <img class="content-image" src="images/print_case_pics_20260821_140757/IMG_20260612_142821_904.webp" alt="Microcontroller Case Project overview image">
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>&copy; 2026 Sam Ciavarella — Microcontroller Case Project</p>
+    <p>Lewis Web Unit</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
